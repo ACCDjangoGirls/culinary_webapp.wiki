@@ -79,7 +79,7 @@ from a local version of the code instead of using the Github package repo. Ask @
 
 # Troubleshooting Tips
 
-- To read Caddy's log: `sudo journalctl -u caddy -n 50'
+- To read Caddy's log: `sudo journalctl -u caddy -n 50`
 - To read Docker logs (only works if you've cd'd to /srv/culinary_app):  `docker compose logs db` or `docker compose logs web`
 
 ## Thanks
