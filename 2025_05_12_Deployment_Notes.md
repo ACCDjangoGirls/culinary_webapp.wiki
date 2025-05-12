@@ -70,6 +70,12 @@ docker compose down -v
 docker compose pull
 docker compose up -d
 ```
+Then we open a shell into the Django container with: `docker compose exec web bash`. Once we have a shell into the container, we run:
+```
+python manage.py makemigrations
+python manage.py migrate
+```
+
 This code turns off all the containers and destroys all their data, incluidng data in volumes, pulls the latest version of the container from the github package repo, and then restarts the containers (in daemon mode so that they will continue to run after you log out)
 
 ## Locally
