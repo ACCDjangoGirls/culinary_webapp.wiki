@@ -1,4 +1,6 @@
 # How to login to the ACC website gmail account
 
-Email: accculinary.website@gmail.com
-password: M0ntyPyth0n!
+</p>Email: accculinary.website@gmail.com
+Password: M0ntyPyth0n!<p>
+
+<p>Contact @Sparky (Lucy Day) for information about the recovery phone number and email </p>
