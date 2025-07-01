@@ -74,9 +74,10 @@ Then we open a shell into the Django container with: `docker compose exec web ba
 ```
 python manage.py makemigrations
 python manage.py migrate
+python mange.py loaddata fixture
 ```
 
-This code turns off all the containers and destroys all their data, incluidng data in volumes, pulls the latest version of the container from the github package repo, and then restarts the containers (in daemon mode so that they will continue to run after you log out)
+This code turns off all the containers and destroys all their data, incluidng data in volumes, pulls the latest version of the container from the github package repo, and then restarts the containers (in daemon mode so that they will continue to run after you log out), rebuilds the database, and reloads our fixture data.
 
 ## Locally
 
